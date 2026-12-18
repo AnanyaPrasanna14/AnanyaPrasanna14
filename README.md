@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there! 👋 I'm Ananya Prasanna
 
-<!--
-**AnanyaPrasanna14/AnanyaPrasanna14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Graduate
 
-Here are some ideas to get you started:
+💻 Aspiring Java Full Stack Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- Interested in Java Full Stack Development.
+- Currently learning Java, SQL, HTML, CSS and JavaScript.
+- Enjoy building projects and learning new technologies.
+- Always curious to explore and improve my skills.
+
+### Technical Skills
+- **Languages:** Java
+- **Web Technologies:** HTML, CSS, JavaScript
+- **Database:** SQL
+
+### Projects
+- **AI-Based Intrusion Detection System**
+  - A project focused on detecting network intrusions using machine learning techniques.
+
+### Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/ananya-prasanna-3ba7b3257)
+- [GitHub](https://github.com/AnanyaPrasanna14)
+
+---
+✨ Learning, building and growing every day!
